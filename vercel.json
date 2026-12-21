@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/cyberdeals/round-manager",
+      "destination": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/roundmanager",
+      "permanent": true
+    },
+    {
+      "source": "/cyberdeals/round-manager/",
+      "destination": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/roundmanager",
+      "permanent": true
+    },
+    {
+      "source": "/cyberdeals/cyberraise",
+      "destination": "https://docs.metalex.tech/using-the-apps/cyberraise",
+      "permanent": true
+    },
+    {
+      "source": "/cyberdeals/cyberraise/",
+      "destination": "https://docs.metalex.tech/using-the-apps/cyberraise",
+      "permanent": true
+    }
+  ]
+}
