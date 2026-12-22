@@ -1,25 +1,268 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "routes": [
     {
-      "source": "/cyberdeals/round-manager",
-      "destination": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/roundmanager",
-      "permanent": true
+      "src": "^/(?:index(?:\\.html)?)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/"
+      }
     },
     {
-      "source": "/cyberdeals/round-manager/",
-      "destination": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/roundmanager",
-      "permanent": true
+      "src": "^/(?:(?:os/)?meta[lL]ex-os-intro|getting-started|faq)(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/webapp"
+      }
     },
     {
-      "source": "/cyberdeals/cyberraise",
-      "destination": "https://docs.metalex.tech/using-the-apps/cyberraise",
-      "permanent": true
+      "src": "^/(?:os/)?key-terms(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/reference/glossary"
+      }
     },
     {
-      "source": "/cyberdeals/cyberraise/",
-      "destination": "https://docs.metalex.tech/using-the-apps/cyberraise",
-      "permanent": true
+      "src": "^/(?:cybercorps(?:/overview|/what-is-a-cyber(?:CORP|corp))?|(?:os/)?borg/borg-types/(?:bizborg|bzborg))(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/how-cybercorps-works/explanation"
+      }
+    },
+    {
+      "src": "^/cybercorps/cybercorps-os(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/company"
+      }
+    },
+    {
+      "src": "^/cybercorps/governance-and-officers(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/company/boardroom"
+      }
+    },
+    {
+      "src": "^/cybercorps/launching-a-cybercorp(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/formation"
+      }
+    },
+    {
+      "src": "^/cybercorps/on-?chain-capital-structure(?:/benefits)?(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/company/captable"
+      }
+    },
+    {
+      "src": "^/cybercorps/onchain-capital-structure/(?:core-components|corporate-actions)(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/issuancemanager"
+      }
+    },
+    {
+      "src": "^/cybercorps/onchain-capital-structure/tokenized-stock-certificates(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/how-cybercorps-works/constitutive-vs-pointer"
+      }
+    },
+    {
+      "src": "^/cybercorps/onchain-capital-structure/transfer-restrictions(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/how-to/restrict-transfers"
+      }
+    },
+    {
+      "src": "^/cyberdeals/round-manager(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/roundmanager"
+      }
+    },
+    {
+      "src": "^/cyberdeals/cyberraise(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/cyberraise"
+      }
+    },
+    {
+      "src": "^/(?:cyberdeals|cybercorps)/lexchex(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/using-the-apps/lexchex"
+      }
+    },
+    {
+      "src": "^/(?:(?:cyberdeals|borgs)/)?lexscrow(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/lexscrowlite"
+      }
+    },
+    {
+      "src": "^/(?:(?:cyberdeals|borgs)/)?metavest(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/MetaVesT"
+      }
+    },
+    {
+      "src": "^/(?:cyberdeals|(?:cyberdeals|cybercorps)/deal-flow-and-agreements)(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/dealmanager"
+      }
+    },
+    {
+      "src": "^/protocol/legal-document-signing(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://docs.metalex.tech/building-on-the-protocol/reference/contracts/cyberagreementregistry"
+      }
+    },
+    {
+      "src": "^/(?:(?:(?:os/)?(?:borg|dao)|borgs)/)?intro-to-borgs(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://www.metalex.tech/guides/borg-dao-committee"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg/(?:what-is-a-(?:BORG|borg)|BORGs-OS|borgs-os|dao-landing|borg-types/grantsborg)|(?:os/)?dao/dao-landing)(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://www.metalex.tech/guides/borg-dao-committee"
+      }
+    },
+    {
+      "src": "^/(?:(?:(?:os/)?borg|borgs)/)?borg-types(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://metalex.substack.com/p/assimilating-the-borg-a-new-framework"
+      }
+    },
+    {
+      "src": "^/borg/legal-approach(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/publicDocs/tree/main/BORG-legal-docs"
+      }
+    },
+    {
+      "src": "^/(?:os/)?borg/borg-types/allianceborg(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/publicDocs/tree/main/BORG-legal-docs/Lido-BORGs/Lido-Alliance-BORG"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/borg-core(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core"
+      }
+    },
+    {
+      "src": "^/(?:borgs/)?onchain-borgs(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/borg-modes(?:/blacklist|/unrestricted|/whitelist)?(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/borgCore.sol"
+      }
+    },
+    {
+      "src": "^/borg/borg-auth(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/libs/auth.sol"
+      }
+    },
+    {
+      "src": "^/(?:(?:(?:os/)?borg|borgs)/)?conditions(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/tree/main/src/libs/conditions"
+      }
+    },
+    {
+      "src": "^/borg/governance-adapters(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/tree/main/src/libs/governance"
+      }
+    },
+    {
+      "src": "^/borg/helpers(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/tree/main/src/libs/helpers"
+      }
+    },
+    {
+      "src": "^/borg/hooks(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/tree/main/src/libs/hooks"
+      }
+    },
+    {
+      "src": "^/(?:(?:(?:os/)?borg|borgs)/)?implants(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/tree/main/src/implants"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/implants/dao-veto-grant(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/implants/daoVetoGrantImplant.sol"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/implants/dao-vote-grant(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/implants/daoVoteGrantImplant.sol"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/implants/eject(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/implants/ejectImplant.sol"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/implants/fail-safe(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/implants/failSafeImplant.sol"
+      }
+    },
+    {
+      "src": "^/(?:(?:os/)?borg|borgs)/implants/optimistic-grant(?:/|\\.html|/index\\.html)?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://github.com/MetaLex-Tech/borg-core/blob/main/src/implants/optimisticGrantImplant.sol"
+      }
     }
   ]
 }

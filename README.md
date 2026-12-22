@@ -1,8 +1,14 @@
-# MetaLeX OS Docs
+# Legacy MetaLeX documentation
 
-This is a [Vocs](https://vocs.dev) project bootstrapped with the Vocs CLI.
+The current documentation is at [docs.metalex.tech](https://docs.metalex.tech/).
+The legacy Vercel project redirects old links to their closest current references.
+It serves only crawler instructions from disk. Other requests return 404.
 
-## Development
+Run `npm test` to check the redirects. Keep the archived Vocs pages out of the
+public output. Vercel project rules run before the repository rules, so check
+for project overrides before you change a destination.
+
+## Local archive
 
 Use the provided `Makefile` targets to work with the project without seeing
 npm proxy warnings:
